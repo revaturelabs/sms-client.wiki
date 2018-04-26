@@ -12,7 +12,7 @@ The Staging Management System (SMS) is used primarily by the staging manager to 
 * Issue tracking
 
 # Architecture
-* Overview
+* [Architecture](https://github.com/revaturelabs/sms-client/wiki/Architecture-Overview)
 * Client-side
 * Server-side
 * Database
