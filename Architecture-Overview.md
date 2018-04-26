@@ -1,0 +1,2 @@
+# Architecture
+The SMS application is being developed with the Angular 5 framework on the front end, utilizing Bootstrap and Material Design libraries. The service layer of the application consists of calls to Gambit's RESTful microservices.
