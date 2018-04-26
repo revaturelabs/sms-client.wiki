@@ -1,0 +1,2 @@
+# Staging Management System - Client Application
+The Staging Management System (SMS) is used primarily by the Staging Manager to track the status of associates in staging as well as to generate reports. An associate can mark themselves as present or absent. The staging manager will receive a notification when an associate is marked absent. The staging manager can view the status of associates as well as upload Excel files.
